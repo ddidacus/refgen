@@ -1,0 +1,230 @@
+Molecule Name,SMILES,Prioritized_GWP_100,k(OH)
+(E)-HFC-1225ye,C(=C(C(F)(F)F)F)F,1.0,1.3e-12
+"(Z)-1,1,1,4,4,4-Hexafluoro-2-butene",C(=CC(F)(F)F)C(F)(F)F,2.08,1.1e-13
+"1,1,1,3,3,3-Hexafluoro-2-propanol",C(C(F)(F)F)(C(F)(F)F)O,206.0,2.5e-14
+"1,1,1,3,3,3-Hexafluoropropan-2-yl formate",C(=O)OC(C(F)(F)F)C(F)(F)F,269.0,2.08e-14
+"1,1,1-Trichloroethane",CC(Cl)(Cl)Cl,161.0,1e-14
+"1,1,2,2-Tetrafluoro-1-methoxyethane",COC(C(F)F)(F)F,328.0,2.22e-14
+"1,1,2,2-Tetrafluoro-3-methoxy-propane",Not Found,1.68,
+"1,1,2-Trifluoro-2-(trifluoromethoxy)-ethane",C(C(F)F)(OC(F)(F)F)F,1260.0,6.7e-15
+"1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12,13,13,15,15-eicosafluoro-2,5,8,11,14-Pentaoxapentadecane",C(OC(C(OC(C(OC(C(OC(C(OC(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F,3630.0,
+"1,1-Difluoroethyl 2,2,2-trifluoroacetate",CC(OC(=O)C(F)(F)F)(F)F,31.0,
+"1,1-Difluoroethyl carbonofluoridate",CC(OC(=O)F)(F)F,27.0,
+"1,2,2,2-Tetrafluoroethyl formate",C(=O)OC(C(F)(F)F)F,470.0,
+"1,2-Dibromo-1,1,2,2-tetrafluoroethane",C(C(F)(F)Br)(F)(F)Br,2170.0,1.5e-16
+"1,2-Dichloroethane",C(CCl)Cl,1.3,2.4e-13
+1-Bromopropane,CCCBr,0.052,1e-12
+"1-Butanol, 2,2,3,3,4,4,4-heptafluoro-",C(C(C(C(F)(F)F)(F)F)(F)F)O,36.5,1e-13
+1-Chlorobutane,CCCCCl,0.007,2e-12
+"1-Ethoxy-1,1,2,2,3,3,3-heptafluoropropane",CCOC(C(C(F)(F)F)(F)F)(F)F,61.0,
+"1-Ethoxy-1,1,2,3,3,3-hexafluoropropane",CCOC(C(C(F)(F)F)F)(F)F,26.4,1.4e-13
+"1-Hexene, 3,3,4,4,5,5,6,6,6-nonafluoro-",C=CC(C(C(C(F)(F)F)(F)F)(F)F)(F)F,0.204,1.29e-12
+"1-Octene, 3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluoro-",C=CC(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F,0.162,1.39e-12
+"1-Propanol, 2,2,3,3,3-pentafluoro-",C(C(C(F)(F)F)(F)F)O,34.3,1e-13
+"1-Propanol, 2,2,3,3-tetrafluoro-",C(C(C(F)F)(F)F)O,14.4,1.85e-13
+"1-Propene, 1,2,3,3,3-pentafluoro-, (1Z)-",C(=C(C(F)(F)F)F)F,0.344,1.3e-12
+"1-Propene, 1,3,3,3-tetrafluoro-, (1Z)-",C(=CF)C(F)(F)F,0.315,6.99e-13
+"1-Propene, 1-chloro-3,3,3-trifluoro-, (1E)-",C(=CCl)C(F)(F)F,3.88,9.4e-13
+"1-Propene, 2,3,3,3-tetrafluoro-",C=C(C(F)(F)F)F,0.501,1.1e-12
+"1H,1H,3H-Perfluorobutanol",C(C(C(C(F)(F)F)F)(F)F)O,30.5,1.3e-13
+1H-Heptafluoropropane,C(C(C(F)(F)F)(F)F)(F)F,2980.0,
+"2,2,2-Trifluoroethanol",C(C(F)(F)F)O,35.7,1e-13
+"2,2,2-Trifluoroethyl 2,2,2-trifluoroacetate",C(C(F)(F)F)OC(=O)C(F)(F)F,7.0,9.4e-14
+"2,2,2-Trifluoroethyl formate",C(C(F)(F)F)OC=O,54.8,
+"2,2,2-Trifluoroethyl trifluoromethyl ether",C(C(F)(F)F)OC(F)(F)F,1100.0,
+"2,2-Difluoroethanol",C(C(F)F)O,6.18,2.7e-13
+"2-Bromo-1,1,1,2-tetrafluoroethane",C(C(F)(F)F)(F)Br,201.0,1.66e-14
+"2-Bromo-1,1,1-trifluoroethane",C(C(F)(F)F)Br,177.0,
+"2-Chloro-1,1,2-trifluoro-1-methoxyethane",COC(C(F)Cl)(F)F,136.0,3.8e-14
+2-Chloroethyl vinyl ether,C=COCCCl,0.0,4.21e-11
+2-Chloropropane,CC(C)Cl,0.181,6.9e-13
+"2-Ethoxy-3,3,4,4,5-pentafluorotetrahydro-2,5-bis[1,2,2,2-tetrafluoro-1-(trifluoromethyl)ethyl]-furan",CCOC1(C(C(C(O1)(C(C(F)(F)F)(C(F)(F)F)F)F)(F)F)(F)F)C(C(F)(F)F)(C(F)(F)F)F,48.7,
+2-Fluoroethanol,C(CF)O,0.53,9e-13
+"3,3,3-Trifluoro-1-propene",C=CC(F)(F)F,0.261,1.45e-12
+"3,3,3-Trifluoropropan-1-ol",C(CO)C(F)(F)F,0.62,9.6e-13
+"3,3,3-Trifluoropropyl formate",C(COC=O)C(F)(F)F,17.0,
+"3,3,4,4,5,5,6,6,7,7,7-Undecafluoroheptan-1-ol",C(CO)C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F,0.533,
+"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-Nonadecafluoroundecan-1-ol",C(CO)C(C(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F,0.273,
+"3,3,4,4,5,5,6,6,7,7,8,8,9,9,9-Pentadecafluorononan-1-ol",C(CO)C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F,0.449,
+3-Butenenitrile,C=CCC#N,0.002,1.57e-11
+"3-Pentanone, 1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-",C(=O)(C(C(F)(F)F)(C(F)(F)F)F)C(C(F)(F)F)(F)F,0.114,
+"4,4,4-Trifluorobutan-1-ol",C(CC(F)(F)F)CO,0.049,
+"Acetic acid, trifluoro-, methyl ester",COC(=O)C(F)(F)F,82.3,4.98e-14
+Bromodifluoromethane,C(F)(F)Br,380.0,
+Bromoethane,CCBr,0.487,3.4e-13
+Butane,CCCC,0.006,2.38e-12
+"Butane, 1,1,1,2,2,3,3,4,4-nonafluoro-4-methoxy-",COC(C(C(C(F)(F)F)(F)F)(F)F)(F)F,460.0,
+CFC-11,C(F)(Cl)(Cl)Cl,6230.0,4e-17
+CFC-112,C(C(F)(Cl)Cl)(F)(Cl)Cl,4620.0,3e-16
+CFC-113,C(C(F)(Cl)Cl)(F)(F)Cl,6520.0,3e-16
+CFC-113a,C(C(Cl)(Cl)Cl)(F)(F)F,3930.0,
+CFC-114,C(C(F)(F)Cl)(F)(F)Cl,9430.0,1e-20
+CFC-114a,C(C(F)(Cl)Cl)(F)(F)F,7420.0,
+CFC-115,C(C(F)(F)Cl)(F)(F)F,9600.0,1e-20
+CFC-12,C(F)(F)(Cl)Cl,12500.0,9e-17
+CFC-13,C(F)(F)(F)Cl,16200.0,7e-16
+Carbon dioxide,C(=O)=O,1.0,
+Carbon tetrachloride,C(Cl)(Cl)(Cl)Cl,2200.0,9e-17
+Carbon tetrafluoride,C(F)(F)(F)F,7380.0,4e-16
+Chloroethane,CCCl,0.481,3.7e-13
+Chlorofluorocarbons,Not Found,0.0,
+Chloroform,C(Cl)(Cl)Cl,20.6,1e-13
+Chloromethane,CCl,5.54,3.5e-14
+Crotonaldehyde,CC=CC=O,0.0,3.6e-11
+Dibromodifluoromethane,C(F)(F)(Br)Br,216.0,5e-16
+Dibromomethane,C(Br)Br,1.51,1.2e-13
+Difluoro(fluoromethoxy)methane,C(OC(F)F)F,751.0,
+Difluoro(methoxy)methane,COC(F)F,136.0,
+"Difluoromethyl 2,2,2-trifluoroacetate",C(OC(=O)C(F)(F)F)(F)F,27.0,
+Dimethyl ether,COC,1.0,2.83e-12
+Dimethyldifluoromethane,CC(C)(F)F,599.0,
+Enflurane,C(C(OC(F)F)(F)F)(F)Cl,654.0,1.2e-14
+Ethane,CC,0.437,2.49e-13
+"Ethane, (trifluoromethoxy)-",CCOC(F)(F)F,29.2,1.5e-13
+"Ethane, 1,1,1,2,2-pentafluoro-2-methoxy-",COC(C(F)(F)F)(F)F,747.0,1.19e-14
+"Ethane, 1,1,1,2-tetrafluoro-2-(trifluoromethoxy)-",C(C(F)(F)F)(OC(F)(F)F)F,7520.0,1.15e-15
+"Ethane, 1,1,1-trifluoro-2-methoxy-",COCC(F)(F)F,2.06,5.9e-13
+"Ethane, 1,1,2,2-tetrafluoro-1-(fluoromethoxy)-",C(OC(C(F)F)(F)F)F,871.0,
+"Ethane, 1,1-dichloro-1,2-difluoro-",C(C(F)(Cl)Cl)F,342.0,
+"Ethane, 1,1-difluoro-2-(trifluoromethoxy)-",C(C(F)F)OC(F)(F)F,934.0,
+"Ethane, 1,2-dichloro-1-fluoro-",C(C(F)Cl)Cl,46.6,
+"Ethane, 1-(difluoromethoxy)-1,1,2,2-tetrafluoro-",C(C(OC(F)F)(F)F)(F)F,4240.0,
+"Ethane, 1-ethoxy-1,1,2,2-tetrafluoro-",CCOC(C(F)F)(F)F,12.5,2.2e-13
+"Ethane, 2-(difluoromethoxy)-1,1,1,2-tetrafluoro-, (+-)-",C(C(F)(F)F)(OC(F)F)F,2590.0,4.2e-15
+"Ethane, 2-(difluoromethoxy)-1,1,1-trifluoro-",C(C(F)(F)F)OC(F)F,878.0,1.1e-14
+"Ethene, (2,2,2-trifluoroethoxy)-",C=COCC(F)(F)F,0.058,2.96e-11
+Ethyl nonafluorobutyl ether,CCOC(C(C(C(F)(F)F)(F)F)(F)F)(F)F,60.7,
+Ethyl trifluoroacetate,CCOC(=O)C(F)(F)F,1.58,2.36e-13
+Ethylene dibromide,C(CBr)Br,1.02,2.3e-13
+Fluoro(fluoromethoxy)methane,C(OCF)F,617.0,
+Fluoro(methoxy)methane,COCF,13.0,
+HCFC-121,C(C(F)(Cl)Cl)(Cl)Cl,58.3,
+HCFC-122,C(C(F)(F)Cl)(Cl)Cl,56.4,4.99e-14
+HCFC-122a,C(C(F)(Cl)Cl)(F)Cl,245.0,1.6e-14
+HCFC-123,C(C(F)(F)F)(Cl)Cl,90.4,3.6e-14
+HCFC-123a,C(C(F)(F)Cl)(F)Cl,395.0,1.26e-14
+HCFC-124,C(C(F)(F)F)(F)Cl,597.0,8.94e-15
+HCFC-124a,C(C(F)(F)Cl)(F)F,2070.0,
+HCFC-132,C(C(F)Cl)(F)Cl,122.0,
+HCFC-133a,C(C(F)(F)F)Cl,388.0,1.2e-14
+HCFC-141b,CC(F)(Cl)Cl,860.0,5.8e-15
+HCFC-142b,CC(F)(F)Cl,2300.0,3.4e-15
+HCFC-21,C(F)(Cl)Cl,160.0,3e-14
+HCFC-22,C(F)(F)Cl,1960.0,4.9e-15
+HCFC-225ca,C(C(C(F)(F)F)(F)F)(Cl)Cl,137.0,2.43e-14
+HCFC-225cb,C(C(C(F)(F)Cl)(F)F)(F)Cl,568.0,8.9e-15
+HCFC-31,C(F)Cl,79.4,3.9e-14
+HFC-1234ze(E),C(=CF)C(F)(F)F,1.0,6.99e-13
+HFC-125,C(C(F)(F)F)(F)F,3740.0,2e-15
+HFC-134,C(C(F)F)(F)F,1260.0,6.1e-15
+HFC-1345zfc,C=CC(C(F)(F)F)(F)F,0.182,1.4e-12
+HFC-134a,C(C(F)(F)F)F,1530.0,4.5e-15
+HFC-143,C(C(F)F)F,364.0,1.7e-14
+HFC-143a,CC(F)(F)F,5810.0,1.3e-15
+HFC-152,C(CF)F,21.5,9.7e-14
+HFC-152a,CC(F)F,164.0,3.3e-14
+HFC-161,CCF,4.84,2.2e-13
+HFC-227ea,C(C(F)(F)F)(C(F)(F)F)F,3600.0,1.7e-15
+HFC-23,C(F)(F)F,14600.0,3.1e-16
+HFC-236cb,C(C(C(F)(F)F)(F)F)F,1350.0,6.8e-15
+HFC-236ea,C(C(F)F)(C(F)(F)F)F,1500.0,5.2e-15
+HFC-236fa,C(C(F)(F)F)C(F)(F)F,8690.0,3.3e-16
+HFC-245ca,C(C(C(F)F)(F)F)F,787.0,9.2e-15
+HFC-245cb,CC(C(F)(F)F)(F)F,4550.0,1.5e-15
+HFC-245ea,C(C(F)F)(C(F)F)F,255.0,1.7e-14
+HFC-245eb,C(C(C(F)(F)F)F)F,325.0,1.7e-14
+HFC-245fa,C(C(F)F)C(F)(F)F,962.0,6.9e-15
+HFC-32,C(F)F,771.0,1.1e-14
+HFC-329p,C(C(C(C(F)(F)F)(F)F)(F)F)(F)F,2890.0,
+HFC-365mfc,CC(CC(F)(F)F)(F)F,914.0,7.1e-15
+HFC-41,CF,135.0,2e-14
+HFC-4310mee,C(C(C(F)(F)F)F)(C(C(F)(F)F)(F)F)F,1600.0,3.4e-15
+HFE 7100,Not Found,460.0,
+HFE-329mcc2,C(C(OC(C(F)(F)F)(F)F)(F)F)(F)F,3770.0,
+HFE-329me3,C(C(OC(F)(F)F)(F)F)(C(F)(F)F)F,4390.0,
+HFE-338mcf2,C(C(F)(F)F)OC(C(F)(F)F)(F)F,1040.0,
+HFE-338mmz1,C(C(F)(F)F)(C(F)(F)F)OC(F)F,3040.0,
+HFE-338pcc13 (HG-01),C(OC(C(OC(F)F)(F)F)(F)F)(F)F,3320.0,
+HFE-347mcf2,C(C(F)F)OC(C(F)(F)F)(F)F,963.0,
+HFE-347mmy1,COC(C(F)(F)F)(C(F)(F)F)F,392.0,
+HFE-347pcf2,C(C(F)(F)F)OC(C(F)F)(F)F,980.0,9.5e-15
+HFE-356mec3,COC(C(C(F)(F)F)F)(F)F,264.0,2.1e-14
+HFE-356mff2,C(C(F)(F)F)OCC(F)(F)F,24.4,1.4e-13
+HFE-356mmz1,COC(C(F)(F)F)C(F)(F)F,8.13,1.27e-13
+HFE-356pcc3,COC(C(C(F)F)(F)F)(F)F,277.0,
+HFE-356pcf2,C(C(F)F)OC(C(F)F)(F)F,831.0,
+HFE-356pcf3,C(C(C(F)F)(F)F)OC(F)F,484.0,
+HFE-365mcf2,CCOC(C(F)(F)F)(F)F,58.0,
+HFE-365mcf3,COCC(C(F)(F)F)(F)F,1.6,6.8e-13
+HG'-01,COC(C(OC)(F)F)(F)F,202.0,
+HG'-02,COC(C(OC(C(OC)(F)F)(F)F)(F)F)(F)F,328.0,
+HG'-03,COC(C(OC(C(OC(C(OC)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F,219.0,
+HG-02,C(OC(C(OC(C(OC(F)F)(F)F)(F)F)(F)F)(F)F)(F)F,5730.0,
+HG-03,C(OC(C(OC(C(OC(C(OC(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F,5350.0,
+HG-20,C(OC(OC(OC(F)F)(F)F)(F)F)(F)F,5300.0,
+HG-21,C(OC(C(OC(OC(OC(F)F)(F)F)(F)F)(F)F)(F)F)(F)F,3890.0,
+HG-30,C(OC(C(OC(OC(F)F)(F)F)(F)F)(F)F)(F)F,3220.0,
+Halon 1011,C(Cl)Br,4.74,1.1e-13
+Halon 1211,C(F)(F)(Cl)Br,1930.0,1e-14
+Halon 1301,C(F)(F)(F)Br,7200.0,2e-17
+Halothane,C(C(F)(F)F)(Cl)Br,45.0,4.7e-14
+"Hexafluoro-1,3-butadiene",C(=C(F)F)(C(=C(F)F)F)F,0.004,1.1e-11
+Hexafluoroethane,C(C(F)(F)F)(F)(F)F,12400.0,
+Hexafluoropropene,C(=C(F)F)(C(F)(F)F)F,0.09,2.15e-12
+Hydrochlorofluorocarbons,Not Found,0.0,
+Hydrofluorocarbons,Not Found,0.0,
+Isoflurane,C(C(F)(F)F)(OC(F)F)Cl,539.0,1.5e-14
+Methane,C,27.9,6.68e-15
+"Methane, (difluoromethoxy)trifluoro-",C(OC(F)(F)F)(F)F,14300.0,
+"Methane, bis(difluoromethoxy)difluoro-",C(OC(OC(F)F)(F)F)(F)F,6060.0,
+"Methane, oxybis[difluoro-",C(OC(F)F)(F)F,6630.0,2.4e-15
+"Methane, trifluoromethoxy-",COC(F)(F)F,616.0,1.2e-14
+"Methyl 2,2-difluoroacetate",COC(=O)C(F)F,3.0,1.33e-13
+Methyl bromide,CBr,2.43,3e-14
+Methyl carbonofluoridate,COC(=O)F,95.0,2.55e-14
+Methyl vinyl ketone,CC(=O)C=C,0.0,1.9e-11
+Methylene chloride,C(Cl)Cl,11.2,1e-13
+Nitrogen trifluoride,N(F)(F)F,17400.0,
+Nitrous oxide,[N-]=[N+]=O,273.0,
+Octafluorocyclopentene,C1(=C(C(C(C1(F)F)(F)F)(F)F)F)F,78.1,4.43e-14
+Octamethylcyclotetrasiloxane,C[Si]1(O[Si](O[Si](O[Si](O1)(C)C)(C)C)(C)C)C,0.739,1.12e-12
+"Octane, octadecafluoro-",C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(C(C(C(F)(F)F)(F)F)(F)F)(F)F,8260.0,
+Perfluorobut-1-ene,C(=C(F)F)(C(C(F)(F)F)(F)F)F,0.102,1.94e-12
+Perfluorobut-2-ene,C(=C(C(F)(F)F)F)(C(F)(F)F)F,1.97,5.8e-13
+Perfluorobutane,C(C(C(F)(F)F)(F)F)(C(F)(F)F)(F)F,10000.0,
+Perfluorobutyl acetate,CC(=O)OC(C(C(C(F)(F)F)(F)F)(F)F)(F)F,2.0,
+Perfluorobutyl formate,C(=O)OC(C(C(C(F)(F)F)(F)F)(F)F)(F)F,392.0,
+Perfluorocyclobutane,C1(C(C(C1(F)F)(F)F)(F)F)(F)F,10200.0,
+Perfluorodecalin,C12(C(C(C(C(C1(F)F)(F)F)(F)F)(F)F)(C(C(C(C2(F)F)(F)F)(F)F)(F)F)F)F,7480.0,
+Perfluorodecalin (cis),C12(C(C(C(C(C1(F)F)(F)F)(F)F)(F)F)(C(C(C(C2(F)F)(F)F)(F)F)(F)F)F)F,7480.0,
+Perfluorodecalin (trans),C12(C(C(C(C(C1(F)F)(F)F)(F)F)(F)F)(C(C(C(C2(F)F)(F)F)(F)F)(F)F)F)F,7480.0,
+Perfluoroethyl acetate,CC(=O)OC(C(F)(F)F)(F)F,2.0,
+Perfluoroethyl formate,C(=O)O.C(C(F)(F)F)(O)(F)F,597.0,1.2e-14
+Perfluoroheptane,C(C(C(C(F)(F)F)(F)F)(F)F)(C(C(C(F)(F)F)(F)F)(F)F)(F)F,8410.0,
+Perfluorohexane,C(C(C(C(F)(F)F)(F)F)(F)F)(C(C(F)(F)F)(F)F)(F)F,8620.0,
+Perfluorooctyl Ethylene,C=CC(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F,0.141,1.28e-12
+Perfluoropentane,C(C(C(F)(F)F)(F)F)(C(C(F)(F)F)(F)F)(F)F,9220.0,
+Perfluoropropane,C(C(F)(F)F)(C(F)(F)F)(F)F,9290.0,
+Perfluoropropyl acetate,CC(=O)OC(C(C(F)(F)F)(F)F)(F)F,2.0,
+Perfluoropropyl formate,C(=O)OC(C(C(F)(F)F)(F)F)(F)F,376.0,
+"Propanal, 3,3,3-trifluoro-",C(C=O)C(F)(F)F,0.025,2.7e-12
+Propane,CCC,0.02,1.11e-12
+"Propane, 1,1,1,2,2,3,3-heptafluoro-3-(1,2,2,2-tetrafluoroethoxy)-",C(C(F)(F)F)(OC(C(C(F)(F)F)(F)F)(F)F)F,6630.0,1e-15
+"Propane, 1,1,1,2,2,3,3-heptafluoro-3-methoxy-",COC(C(C(F)(F)F)(F)F)(F)F,576.0,1.1e-14
+"Propane, 1,1,1-trifluoro-",CCC(F)(F)F,74.8,
+"Propane, 2-(difluoromethoxymethyl)-1,1,1,2,3,3,3-heptafluoro-",COC(C(C(F)(F)F)(C(F)(F)F)F)(F)F,437.0,
+"Propane, 2-(ethoxydifluoromethyl)-1,1,1,2,3,3,3-heptafluoro-",CCOC(C(C(F)(F)F)(C(F)(F)F)F)(F)F,34.3,
+Sevoflurane,C(OC(C(F)(F)F)C(F)(F)F)F,195.0,3.5e-14
+Sulfur hexafluoride,FS(F)(F)(F)(F)F,25200.0,
+Sulfuryl fluoride,O=S(=O)(F)F,4630.0,
+Tetrachloroethylene,C(=C(Cl)Cl)(Cl)Cl,6.34,1.7e-13
+Tetrafluoroethene,C(=C(F)F)(F)F,0.004,1.04e-11
+Tribromomethane,C(Br)(Br)Br,0.25,2.7e-13
+Trichloroethylene,C(=C(Cl)Cl)Cl,0.044,2.2e-12
+Trifluoro(fluoromethoxy)methane,C(OC(F)(F)F)F,222.0,
+Trifluoro(trifluoromethoxy)ethylene,C(=C(F)F)(OC(F)(F)F)F,0.01,2.8e-12
+Trifluoromethyl acetate,CC(=O)OC(F)(F)F,2.0,
+Trifluoromethyl formate,C(=O)OC(F)(F)F,588.0,1.63e-14
+Trifluoromethyl sulfur pentafluoride,C(F)(F)(F)S(F)(F)(F)(F)F,18500.0,
+Vinyl fluoride,C=CF,0.024,5e-12
+Vinylidene fluoride,C=C(F)F,0.052,2.8e-12

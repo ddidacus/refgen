@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+main.py
+
+# Logs
+logs/
+*.log
+
+# Data
+*.ipynb
+
+# Saved models
+model_runs/
+models/
+
+#Feature cache
+feature_cache
+
+# Environment
+.env
+venv/
+env/
+ENV/
+.venv/
+.DS_Store
+
+# AutoDe simulations
+autode_reactions/
+
+# FafDrugs2
+src/predict/toxicity/Faf_base_data/
+
+# Outputs
+output/
+
+# Smi Ted files
+smi_ted_checkpoints/
+data/smi_ted_finetune_data/
+# trained models
+*.pt
+
+# Slurm
+*.err
+*.out
+
+#WandB 
+wandb/
+rlft_cop_results/
+*.tar.gz
